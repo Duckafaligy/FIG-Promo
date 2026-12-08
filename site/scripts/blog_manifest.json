@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28",
+ "generated": "2026-12-02",
  "groups": [
   "eat-out-for-less",
   "fill-quiet-hours",
@@ -7,6 +7,50 @@
   "fig-in-markham"
  ],
  "posts": [
+  {
+   "slug": "two-locations-on-fig-restaurants-setup-staff-results",
+   "title": "Two locations on FIG: what to keep the same and what to set up twice",
+   "topic": "For restaurants",
+   "group": "fill-quiet-hours",
+   "date": "2026-12-02",
+   "publish_at": "2026-12-02T12:00:00-05:00",
+   "status": "live",
+   "words": 1034,
+   "dek": "FIG supports up to 2 locations for now. Here is how to decide what is shared between them and what each needs: hours, menu, photos, staff and deals, with an example of reading the results side by side."
+  },
+  {
+   "slug": "december-eating-out-budget-markham-diners-deals-math",
+   "title": "Eating out in December on a budget: a Markham month with the math",
+   "topic": "For diners",
+   "group": "eat-out-for-less",
+   "date": "2026-12-01",
+   "publish_at": "2026-12-01T12:00:00-05:00",
+   "status": "live",
+   "words": 1009,
+   "dek": "December usually means more lunches, dinners and get-togethers. Here is how to set a number, sort your meals by type, use deals on the ones that fit, and see what a month adds up to, with the arithmetic."
+  },
+  {
+   "slug": "takeout-pickup-handoff-routine-restaurants-fig",
+   "title": "Takeout pickups on FIG: a handoff routine for your team",
+   "topic": "For restaurants",
+   "group": "takeout-and-money",
+   "date": "2026-11-30",
+   "publish_at": "2026-11-30T12:00:00-05:00",
+   "status": "live",
+   "words": 1074,
+   "dek": "A takeout order on FIG moves from accepted to ready to collected. Here is a simple routine for your team: when the kitchen starts, what the pickup code is for, what staff should never ask for, and the math on one order."
+  },
+  {
+   "slug": "try-a-new-restaurant-markham-reviews-menu-deal-check",
+   "title": "Trying a new restaurant in Markham for less: how to lower the risk",
+   "topic": "For diners",
+   "group": "eat-out-for-less",
+   "date": "2026-11-29",
+   "publish_at": "2026-11-29T12:00:00-05:00",
+   "status": "live",
+   "words": 1022,
+   "dek": "A new place can be a great find or a wasted evening. Here is how to read the menu, reviews and deal on FIG before you go, and how a deal changes what a miss costs, with the math."
+  },
   {
    "slug": "deals-you-can-use-more-than-once-diners-fig-how-it-works",
    "title": "Deals you can use more than once: how repeat deals work for diners",

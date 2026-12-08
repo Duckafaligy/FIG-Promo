@@ -3129,4 +3129,212 @@ POSTS = [
               ("Who can write reviews?", "Reviews come only from scanned visits. Deals get likes, and restaurants get stars."),
               ("Can restaurants see my phone number?", "No. Restaurants never see diners' phone numbers.")]),
 
+    # ---------------------------------------------------------------- batch of 4 queued posts (publish_at: hidden until then)
+    dict(slug="work-out-your-food-cost-before-you-post-a-fig-deal-restaurants", screen="tdash", title="Work out your food cost before you post a deal: a simple method", date="2026-12-07", publish_at="2026-12-07T12:00:00-05:00", updated="2026-12-07", topic="For restaurants", group="fill-quiet-hours",
+         dek="A deal is only a good idea if the dish still leaves you something. Here is a simple way to work out what a dish costs you to make, with a worked example and a table you can redo with your own numbers.",
+         desc="How a Markham restaurant can work out food cost per dish before posting a FIG deal: add up the ingredients, divide by the menu price, and check what each use leaves, with a worked example.",
+         seo="Work out food cost before posting a restaurant deal",
+         keywords="restaurant food cost, food cost percentage, how to price a restaurant deal, restaurant deal math, Markham restaurants, FIG restaurants, 2 for 1 cost",
+         points=["Food cost is what the ingredients and packaging for one dish cost you, not the menu price.",
+                 "Divide the food cost by the menu price to get a percentage you can compare across dishes.",
+                 "In the example, a $16 dish that costs $4.80 to make leaves $11.20 before a deal and $8.20 after $3 off.",
+                 "A 2 for 1 gives away a whole dish, so check it on your lowest-margin dish first.",
+                 "Posting deals, scanning and the dashboard cost nothing on FIG, so the only cost of a deal is the discount you give."],
+         sections=[
+             ("The short answer", """<p>Food cost is what it costs you to make one dish: the ingredients, plus any packaging for takeout. Add those up, divide by the menu price, and you have a percentage you can compare across your menu. Before you post a deal, subtract the discount from the price and check that something still remains after food cost.</p>
+<p>Signing up, setting up the page, going live, posting deals, scanning and the dashboard cost nothing on FIG. The cost of a deal is the discount you give, and this post shows how to measure it."""+"""</p>"""),
+             ("Why work it out first", """<p>A deal that looks generous to diners can quietly cost you money if you do not know your numbers. A restaurant that guesses may offer a 2 for 1 on a dish that only just covers its own ingredients, and then give one away. Ten minutes with a calculator, before the deal goes live, is cheaper than a month of finding out from your till."""+"""</p>
+<p>This is general information, not accounting advice. Your own costs, wages and rent are different from any example here."""+"""</p>"""),
+             ("Step 1: list what goes into one dish", """<p>Pick one dish and write down everything on the plate. Weigh or count it if you can, rather than estimating.</p>
+<ul><li><strong>Main ingredients.</strong> Protein, noodles, rice, vegetables, bread, whatever the dish is built on.</li><li><strong>Small items.</strong> Oil, sauce, garnish, seasoning. They are easy to forget, and they add up over a day.</li><li><strong>Packaging for takeout.</strong> A container, a bag, cutlery and a napkin, if the dish goes out in a box.</li></ul>
+<p>Use what you paid per unit on your last invoice, then work out the share that goes in one portion. If a 1 kg bag of rice costs $3 and a portion uses 100 g, the rice costs 30 cents."""+"""</p>"""),
+             ("Step 2: turn it into a percentage", """<p>Divide the food cost by the menu price. The result tells you how much of each sale goes straight back into ingredients. A lower percentage means more is left to cover wages, rent and profit.</p>
+<div class="callout math"><b>One dish, worked out (example)</b><table><thead><tr><th>Line</th><th>Amount</th></tr></thead><tbody>
+<tr><td>Menu price</td><td>$16.00</td></tr>
+<tr><td>Ingredients</td><td>$4.30</td></tr>
+<tr><td>Small items (oil, sauce, garnish)</td><td>$0.50</td></tr>
+<tr><td>Food cost</td><td>$4.30 + $0.50 = $4.80</td></tr>
+<tr><td>Food cost percentage</td><td>$4.80 &divide; $16.00 = 30%</td></tr>
+<tr><td>Left before any deal</td><td>$16.00 &minus; $4.80 = $11.20</td></tr>
+</tbody></table></div>
+<p>These are round example numbers, not a real restaurant. Redo the table with your own."""+"""</p>"""),
+             ("Step 3: check the deal against it", """<p>Now put each FIG deal type through the same table. FIG lets you post a 2 for 1, a percent off, a dollar off, or free with a dish. The food cost does not change when you discount, so every dollar of discount comes straight out of what is left.</p>
+<div class="callout math"><b>The same $16 dish with four deals (example)</b><table><thead><tr><th>Deal</th><th>Diner pays</th><th>Food cost</th><th>Left per use</th></tr></thead><tbody>
+<tr><td>No deal</td><td>$16.00</td><td>$4.80</td><td>$11.20</td></tr>
+<tr><td>$3 off</td><td>$13.00</td><td>$4.80</td><td>$8.20</td></tr>
+<tr><td>20% off</td><td>$12.80</td><td>$4.80</td><td>$8.00</td></tr>
+<tr><td>2 for 1 (two diners, one pays)</td><td>$16.00</td><td>2 &times; $4.80 = $9.60</td><td>$6.40 for two diners</td></tr>
+<tr><td>Free side that costs $1.50 to make, with this dish</td><td>$16.00</td><td>$4.80 + $1.50 = $6.30</td><td>$9.70</td></tr>
+</tbody></table></div>
+<p>In this example the 2 for 1 leaves $6.40 for two plates, which is $3.20 a plate, against $11.20 with no deal. It can still be worth it if the second diner would not have come, or orders a drink and a side. If both would have come anyway, it is expensive. <a href="/blog/deal-types-percent-dollar-2-for-1">% off, $ off or 2-for-1?</a> goes through the types in more detail, and <a href="/blog/free-with-a-dish-deal-pricing-restaurant-math">the free-with-a-dish post</a> covers the last row."""+"""</p>"""),
+             ("Step 4: pick the dish for the deal", """<p>Once you have the percentage for several dishes, the choice gets easier. The best dish for a deal is usually one with a low food cost percentage and a quick prep time.</p>
+<table><thead><tr><th>Dish type (example)</th><th>Food cost</th><th>Good for a deal?</th></tr></thead><tbody>
+<tr><td>Noodles or rice dish, 25% to 30%</td><td>Low</td><td>Often yes, especially dollar off or percent off</td></tr>
+<tr><td>Dish with a pricey protein, 40% or more</td><td>High</td><td>Be careful. A small dollar off may be safer than a 2 for 1</td></tr>
+<tr><td>Drink or side, under 20%</td><td>Very low</td><td>Good as the free item in a free-with-a-dish deal</td></tr>
+<tr><td>Dish that needs long prep</td><td>Depends</td><td>Check that your kitchen can cope with a rush</td></tr>
+</tbody></table>
+<p>The percentages in the table are examples to show the idea, not targets. Your own costs decide."""+"""</p>"""),
+             ("Don't forget what the diner adds", """<p>A diner who comes in for a deal often orders more: a drink, a side, a dessert. These extras are usually at full price, and they can make a deal pay for itself. Look at your till for a few orders that came in on a deal and see what else was on the bill. If the extras are small, treat the deal as a cost you take to fill a seat. If they are large, the deal is closer to a way to get people through the door."""+"""</p>
+<p>Keep this honest. Do not count extras that diners would have bought anyway. <a href="/blog/regulars-using-your-deal-restaurant-math">Regulars using your deal</a> shows how to separate new faces from regulars."""+"""</p>"""),
+             ("What about takeout", """<p>If you turn on takeout paid in the app, there are two more costs. Stripe's card fee of 2.9% + $0.30 for most Canadian cards comes off the payment, and FIG keeps 5% of the food after any deal and before tax, on takeout orders only (plus HST on that fee once FIG is registered for HST). Nothing is taken on dine-in. For one $16 dish with no deal, and putting HST aside, that is 5% of $16.00 = $0.80 to FIG, plus Stripe's fee on the payment. <a href="/blog/takeout-order-math-what-you-keep">Takeout order math</a> has the full worked examples."""+"""</p>
+<p>Add packaging to your food cost for takeout dishes. A container and a bag add to the cost of every takeout dish."""+"""</p>"""),
+             ("A short routine to keep it current", """<ol><li>Pick your five most-ordered dishes.</li><li>Work out the food cost of each, with the table above.</li><li>Write the percentage next to each one on a sheet by the till.</li><li>Redo the numbers when a supplier changes a price, or every few months.</li><li>Before you post a deal, check the dish on the sheet.</li></ol>
+<p>After the deal has run, compare what you expected with what your results show. <a href="/blog/read-your-deal-results-keep-change-or-stop">Reading your deal results</a> explains what the dashboard shows deal by deal."""+"""</p>"""),
+         ],
+         faq=[("What is food cost?", "It is what the ingredients, and any packaging, for one dish cost you. It does not include wages or rent."),
+              ("How do I work out food cost percentage?", "Divide the food cost of the dish by its menu price. A dish that costs $4.80 to make and sells for $16 has a food cost of 30%."),
+              ("Should I put a deal on my most expensive dish?", "Check the arithmetic first. A dish with a high food cost leaves less, so a large discount can leave very little."),
+              ("Does the discount change my food cost?", "No. The ingredients cost the same, so the whole discount comes out of what is left."),
+              ("Which deal types can I post on FIG?", "A 2 for 1, a percent off, a dollar off, or free with a dish, live now or scheduled."),
+              ("Does it cost anything to post a deal on FIG?", "Signing up, setting up the page, going live, posting deals, scanning and the dashboard cost nothing. The cost is the discount you give."),
+              ("Is this accounting advice?", "No. It is general information. Ask your accountant about your own books.")]),
+
+    dict(slug="large-group-table-of-eight-your-fig-deal-restaurants-how-to-handle", screen="tscanner", title="A table of eight and your deal: how to handle a large group on FIG", date="2026-12-08", publish_at="2026-12-08T12:00:00-05:00", updated="2026-12-08", topic="For restaurants", group="fill-quiet-hours",
+         dek="When a big party shows up and everyone has a deal, your team needs a routine. Here is how scans, uses per diner and the bill work for a large table, with a worked example of what a group of eight leaves you.",
+         desc="How a Markham restaurant can handle a large group using FIG deals: one code per diner, scanning at the table, the once-a-day claim, and a worked example of the math for a table of eight.",
+         seo="Large groups and restaurant deals on FIG",
+         keywords="restaurant large group deal, group dining deal restaurant, FIG deals scanning, restaurant deal limits, restaurant deal math, Markham restaurants, FIG restaurants",
+         points=["Every diner claims their own deal and shows their own code, so a table of eight can mean eight scans.",
+                 "A deal code works once, and a diner can claim a deal once a day.",
+                 "Staff scan each diner's code, so decide before the rush whether to scan at the table or at the till.",
+                 "In the example, eight diners on a $4 off deal leave $14.60 each after food cost, and $116.80 for the table.",
+                 "A short line in the deal description about groups avoids an argument at the end of the meal."],
+         sections=[
+             ("The short answer", """<p>On FIG, each diner claims the deal for themselves and shows their own QR code, so a table of eight can bring eight codes. Staff scan each one, and each code works once. Decide ahead of time how your team will scan a large group, and say so in the deal description if you want to set a limit.</p>
+<p>Signing up, setting up the page, going live, posting deals, scanning and the dashboard cost nothing on FIG."""+"""</p>"""),
+             ("How a deal works for one diner", """<p>A quick reminder of the rules that matter for a group. A diner finds your deal, claims it in one tap, and shows a QR code that your staff scan at the restaurant. The code works once, and if you let the deal be used more than once (up to 20 times, with an optional wait between uses), the diner's screen shows a new code after each scan. A diner can claim a deal once a day. Guests can look around, but a diner needs an account to claim."""+"""</p>
+<p>That means a group is simply many single diners. FIG does not have a special group deal, so there is nothing to set up differently. What changes is how your team handles the moment."""+"""</p>"""),
+             ("Decide who scans and when", """<p>When one table has eight codes, you need a routine. Pick one before the busy night, and tell the whole team.</p>
+<table><thead><tr><th>Option</th><th>How it works</th><th>Good for</th></tr></thead><tbody>
+<tr><td>Scan when they order</td><td>A server scans each diner's code as the orders are taken</td><td>Small rooms, where the server is already at the table</td></tr>
+<tr><td>Scan at the end</td><td>Each diner shows their code when the bill comes</td><td>Dishes the kitchen can start without waiting</td></tr>
+<tr><td>Scan at the till</td><td>The group walks to the till, one at a time</td><td>Counter-service restaurants</td></tr>
+</tbody></table>
+<p>Whichever you pick, scan before the bill is added up, so the discount is on the bill. <a href="/blog/train-staff-honour-fig-deal">Train your staff to honour a FIG deal in 10 minutes</a> has a short script you can reuse."""+"""</p>"""),
+             ("What if not everyone has the app", """<p>In a group, some people may not have claimed yet. Diners need an account to claim, and claiming takes a minute. A friendly sentence helps: you can claim now, and I'll come back to you. If a diner cannot claim, they pay the regular price. Do not scan a deal that was not claimed. If you want to be generous, that is your choice as the owner, but it is a different thing from the deal on FIG, and your results will not show it."""+"""</p>"""),
+             ("Do the math for a table of eight", """<p>This is an example with round numbers, not a real restaurant. The deal is $4 off a $16 dish. The food cost of the dish is $4.80, as in <a href="/blog/work-out-your-food-cost-before-you-post-a-fig-deal-restaurants">the food cost post</a>.</p>
+<div class="callout math"><b>Table of eight, each with the deal (example)</b><table><thead><tr><th>Line</th><th>Per diner</th><th>Eight diners</th></tr></thead><tbody>
+<tr><td>Menu price</td><td>$16.00</td><td>8 &times; $16.00 = $128.00</td></tr>
+<tr><td>Discount</td><td>$4.00</td><td>8 &times; $4.00 = $32.00</td></tr>
+<tr><td>Diners pay</td><td>$12.00</td><td>8 &times; $12.00 = $96.00</td></tr>
+<tr><td>Food cost</td><td>$4.80</td><td>8 &times; $4.80 = $38.40</td></tr>
+<tr><td>Left after food cost</td><td>$12.00 &minus; $4.80 = $7.20</td><td>$96.00 &minus; $38.40 = $57.60</td></tr>
+</tbody></table></div>
+<p>With the deal, the table leaves $57.60. Without it, the same eight dishes would leave 8 &times; ($16.00 &minus; $4.80) = $89.60. The deal cost $32.00. Whether that was worth it depends on whether the group came because of the deal. If they did, you gained $57.60 you would not have had. If they were coming anyway, you gave away $32.00. Drinks, sides and desserts at full price change the picture, and they often do for a big table."""+"""</p>"""),
+             ("Set a limit if you need one", """<p>If you worry about a large group on a busy night, there are limits you can set on the deal. You can choose uses per diner and the wait between uses. You can also schedule the deal for quiet hours only, so a table of eight on a Friday at 7 pm is not on the deal at all. <a href="/blog/schedule-fig-deals-live-now-or-scheduled-quiet-hours">Live now or scheduled</a> explains how to start a deal at a set time."""+"""</p>
+<p>Say the rule in the description, in plain words: for example, Weekdays 2 to 5 pm. One deal per person. Diners can see it before they claim, and your team can point to it."""+"""</p>"""),
+             ("Keep the kitchen ahead of the rush", """<p>A large group can slow the room for everyone else. For a booking of eight, a quick word with the kitchen before the table sits helps. If the group arrives during a quiet hour, that is the best case, because the deal was meant to fill those hours. If a large party comes in the middle of a rush, the kitchen may need a few more minutes, and it is fair to tell the table so."""+"""</p>
+<p>For takeout, a big order is still one order for one diner. You can pause takeout or add prep time, if the kitchen is full. <a href="/blog/takeout-rush-pause-prep-time-deals-per-order">Takeout during a rush</a> has the details."""+"""</p>"""),
+             ("A short script for your team", """<p>Staff are more relaxed when they have words ready. Here is one you can adapt, in your own style.</p>
+<ul><li>At the door: Welcome. If anyone has a FIG deal, have your code ready, and I'll scan it when we take your order.</li><li>At the table: Has everyone claimed the deal? You can claim now if you have an account.</li><li>At the bill: Each person's deal is on their own line, so the bill will show it.</li></ul>
+<p>Say the same thing every time, so the whole team can do it without thinking. Put the rule in writing beside the till as well, so a new server can read it on their first shift."""+"""</p>"""),
+             ("Look at the results afterwards", """<p>After a night with a large group, check your dashboard for the scans. Eight scans in an hour will look different from your usual pattern, and your results are shown deal by deal. Note it, so that when you read the month you know why one evening stands out. <a href="/blog/read-your-deal-results-keep-change-or-stop">Reading your deal results</a> explains what to keep, change or stop."""+"""</p>
+<p>Diners can also review after a scanned visit, and a big group is a good chance for several honest reviews. <a href="/blog/reply-to-reviews-restaurants">Replying to reviews</a> has a short guide."""+"""</p>"""),
+         ],
+         faq=[("Can a group use one code?", "No. Each diner claims the deal and shows their own QR code, and a deal code works once."),
+              ("How often can a diner claim a deal?", "A diner can claim a deal once a day."),
+              ("Can I limit how many people use my deal?", "You can set uses per diner and an optional wait between uses, and you can schedule the deal for set hours."),
+              ("What if a diner has not claimed the deal?", "They need an account to claim, which takes a minute. Without a claim, they pay the regular price."),
+              ("Who scans the codes?", "Your staff scan each diner's code. Decide before the rush whether to scan at the table or at the till."),
+              ("Does FIG take anything from a dine-in bill?", "No. FIG takes no commission on the bill and nothing on dine-in. It earns only on takeout orders paid in the app."),
+              ("How do I reach FIG with a question?", "Use the contact page at www.figpromo.ca/contact.")]),
+
+    dict(slug="weekend-brunch-markham-for-less-deals-math-diners-fig", screen="claim", title="Weekend brunch in Markham for less: a table for two, with the math", date="2026-12-09", publish_at="2026-12-09T12:00:00-05:00", updated="2026-12-09", topic="For diners", group="eat-out-for-less",
+         dek="Brunch for two adds up fast once you count the drinks. Here is how to check a FIG deal before you go, compare a 2 for 1, a dollar off and a percent off on the same order, and see what you pay, with the arithmetic.",
+         desc="How to plan a weekend brunch for two in Markham with a FIG deal: check the deal and hours, compare deal types on the same order with worked math, and what to show at the table.",
+         seo="Weekend brunch in Markham for less",
+         keywords="brunch Markham, cheap brunch Markham, brunch deals, restaurant deals Markham, 2 for 1 brunch, eating out on a budget, FIG deals",
+         points=["Check the deal's days and hours on FIG before you go, since a deal can run on set days and hours.",
+                 "Compare deals on the same order: in the example, a 2 for 1 saves $16, $5 off saves $5 and 20% off the mains saves $6.80.",
+                 "Each diner claims for themselves, once a day, and shows a QR code that staff scan.",
+                 "Read the deal's description to see whether one claim covers both of you.",
+                 "Browsing needs no account, but you need an account to claim."],
+         sections=[
+             ("The short answer", """<p>To pay less for weekend brunch in Markham, open the FIG web app at www.figpromo.ca/app, look for a live deal at a place you like, and check the days, hours and rules before you go. Then claim it in one tap and show your QR code when you are at the restaurant. Work out what the deal saves on your usual order, so you can pick the best one.</p>
+<p>FIG is free for diners. Home works as a guest, so you can browse places, menus, reviews and live deals without an account. You need an account to claim."""+"""</p>"""),
+             ("Why brunch costs more than it looks", """<p>A brunch main may be $16 or $18, but a table for two rarely stops at two mains. Coffee, juice, tea and a shared side push the bill up, and the tip is on top. A deal that takes $5 or $15 off is a real saving on a bill of $40, so it is worth five minutes to check which place has one."""+"""</p>
+<p>Deals come from the restaurants themselves, so there may be no brunch deal on a given weekend. If there is none, you can still use FIG to read the menu and reviews before you pick a place. <a href="/blog/check-a-restaurant-on-fig-before-you-go-two-minute-checklist">Before you go: a two-minute check</a> shows how."""+"""</p>"""),
+             ("Step 1: look at the deal's days and hours", """<p>A restaurant can post a deal live now or scheduled, and it can run for set days and hours. A deal that is great on Tuesday afternoon may not be on at 11 am on Sunday. Before you decide, open the deal and read when it runs. If a brunch place has a deal only on weekdays, it may suit a weekday brunch, not a weekend one."""+"""</p>
+<p>Look also at the limits. A restaurant can let a deal be used more than once, up to 20 times, with an optional wait between uses, and a diner can claim a deal once a day. If the description says one per table or one per person, plan around it."""+"""</p>"""),
+             ("Step 2: price your order with the deal", """<p>Here is an example, with round numbers and no real restaurant. Two people order two mains, a $18 dish and a $16 dish, and two drinks at $4 each. The bill before tax and tip is $18 + $16 + $4 + $4 = $42.</p>
+<div class="callout math"><b>The same $42 brunch with three deals (example)</b><table><thead><tr><th>Deal</th><th>How it works in this example</th><th>You pay</th><th>You save</th></tr></thead><tbody>
+<tr><td>No deal</td><td>Full price</td><td>$42.00</td><td>$0.00</td></tr>
+<tr><td>2 for 1 on mains</td><td>The cheaper main, $16, is free</td><td>$42.00 &minus; $16.00 = $26.00</td><td>$16.00</td></tr>
+<tr><td>$5 off</td><td>$5 off the bill</td><td>$42.00 &minus; $5.00 = $37.00</td><td>$5.00</td></tr>
+<tr><td>20% off the mains</td><td>20% of $34, since $18 + $16 = $34</td><td>$42.00 &minus; $6.80 = $35.20</td><td>$6.80</td></tr>
+</tbody></table></div>
+<p>Each restaurant sets its own terms, so the real saving can differ from this example. In the table the 2 for 1 saves the most, but it only helps if you both want a main. If one of you wants only a pastry and a coffee, a $5 off deal may be the better fit."""+"""</p>"""),
+             ("Step 3: claim it", """<p>Claim the deal in one tap on the deal's page. You need an account to claim, and diners must be 14 or older. Each diner claims for themselves, so if you are going with a friend, both of you may need to claim. Read the deal's description to see whether one claim covers both of you. If it is not clear, ask the restaurant."""+"""</p>
+<p>You can claim a deal once a day, so if two places near you both have a deal, pick the one you will use. <a href="/blog/daily-claim-week-of-fig-deals-markham-diners-math">Using your daily claim</a> shows how to spread claims over a week."""+"""</p>"""),
+             ("Step 4: at the table", """<ol><li>Tell your server you are using a FIG deal when you order, not when the bill comes.</li><li>Open your QR code when they ask for it.</li><li>Staff scan it. A deal code works once, so a screenshot of it will not work a second time.</li><li>If the deal can be used more than once, your screen shows a new code after each scan.</li><li>Check that the discount is on the bill before you pay.</li></ol>
+<p>If the scan does not work, stay calm and polite. <a href="/blog/deal-wont-scan-troubleshooting-diners">Deal not working at the counter?</a> lists what to check and what to say."""+"""</p>"""),
+             ("What about the tip", """<p>The discount does not change the work your server did. Many diners tip on the price before the deal, and some tip on the total they pay. It is your choice. For the $42 example, 15% of $42.00 is $6.30, and 15% of $26.00 is $3.90, so the choice can make a difference of $2.40 on that bill. <a href="/blog/tipping-when-you-use-a-restaurant-deal-markham-diners">Tipping when you use a restaurant deal</a> goes through the math."""+"""</p>"""),
+             ("If there is no brunch deal", """<p>Sometimes the place you want has no deal on the day you want. You have three choices: pick another place that has one, pick another day when the deal runs, or go anyway and enjoy it at the regular price. None of these is wrong. A deal is a bonus, and a good brunch is still a good brunch. Use the menu and reviews on FIG to decide, and let the deal tip a close call."""+"""</p>
+<p>You can also look at the same place on a weekday, since a deal can run on set days and hours. A weekday brunch may suit a friend who works flexible hours."""+"""</p>"""),
+             ("Brunch for more than two", """<p>For a bigger table, each diner claims their own deal and shows their own code, so everyone needs an account. Decide who orders what before you claim, so that you do not claim a deal for a place you then skip. For a group, <a href="/blog/birthday-dinner-markham-for-less-deals-math">A birthday dinner in Markham for less</a> shows how to sort out a table with the arithmetic, and the same method works for a brunch."""+"""</p>"""),
+             ("A few ways to keep brunch cheaper", """<ul><li><strong>Share a side.</strong> A shared plate costs less than a second main.</li><li><strong>Check the drinks.</strong> If the deal covers mains only, drinks stay at full price.</li><li><strong>Go when the deal runs.</strong> A time that suits the restaurant's quiet hours often suits a deal too.</li><li><strong>Read the reviews first.</strong> Reviews on FIG come only from scanned visits. Deals get likes, and restaurants get stars. <a href="/blog/how-to-read-restaurant-reviews">How to read a restaurant's reviews</a> has tips.</li></ul>
+<p>Restaurants never see your phone number when you use FIG."""+"""</p>"""),
+         ],
+         faq=[("How do I find a brunch deal in Markham?", "Open www.figpromo.ca/app, browse places and live deals on the map, and read each deal's days and hours."),
+              ("Do I need an account to look for deals?", "No. Home works as a guest. You need an account to claim, order, save or review."),
+              ("How often can I claim a deal?", "A diner can claim a deal once a day."),
+              ("Can two of us use one claim?", "Read the deal's description. Each diner claims for themselves, so you may both need to claim."),
+              ("What do I show at the restaurant?", "Your QR code. Staff scan it, and a deal code works once."),
+              ("Is FIG free for diners?", "Yes. FIG is free for diners."),
+              ("Is there an iPhone or Android app?", "They are coming. FIG is open on the web today at www.figpromo.ca/app.")]),
+
+    dict(slug="find-deals-on-the-fig-map-markham-location-on-or-off-diners", screen="map", title="Finding deals on the FIG map: what works with location on or off", date="2026-12-10", publish_at="2026-12-10T12:00:00-05:00", updated="2026-12-10", topic="For diners", group="eat-out-for-less",
+         dek="You can browse places, menus, reviews and live deals on a map in the FIG web app. Here is how to use it, what location does and does not do, and a worked example of picking one lunch from three.",
+         desc="How to find restaurant deals on the FIG map in Markham: browse as a guest, what turning location on or off changes, how to compare places, and a worked example of picking between three lunches.",
+         seo="Find restaurant deals on the FIG map in Markham",
+         keywords="restaurant deals map Markham, find deals near me, FIG web app, restaurant deals Markham, how to use FIG, eating out on a budget, Markham restaurants",
+         points=["The FIG web app at www.figpromo.ca/app shows places, menus, reviews and live deals on a map.",
+                 "Home works as a guest: browsing needs no account. You need an account to claim, order, save or review.",
+                 "Location is optional and never limits a deal.",
+                 "A diner can claim a deal once a day, so compare before you claim.",
+                 "In the example, the best of three $14 lunches after deals costs $9.50, not $14."],
+         sections=[
+             ("The short answer", """<p>Open www.figpromo.ca/app and you can browse places, menus, reviews and live deals on a map, with no account. Location is optional, and it never limits a deal, so you can look around Markham whether it is on or off. When you find one you like, make an account to claim it in one tap, then show your QR code at the restaurant.</p>
+<p>FIG is free for diners. It opened to diners on November 4, 2026, and you can start right now. The iPhone and Android apps are coming."""+"""</p>"""),
+             ("What you can do as a guest", """<p>You do not need an account to look around. That makes the map a good place to start, even if you are not sure you will use a deal.</p>
+<table><thead><tr><th>What you want to do</th><th>Guest</th><th>With an account</th></tr></thead><tbody>
+<tr><td>Browse places and the map</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Read menus and reviews</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>See live deals</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Claim a deal</td><td>No</td><td>Yes</td></tr>
+<tr><td>Order takeout</td><td>No</td><td>Yes</td></tr>
+<tr><td>Save a place</td><td>No</td><td>Yes</td></tr>
+<tr><td>Write a review</td><td>No</td><td>Yes, after a scanned visit</td></tr>
+</tbody></table>
+<p>Diners must be 14 or older to make an account. <a href="/blog/browse-fig-as-a-guest-or-make-an-account-markham-diners">Browsing FIG as a guest</a> has more on the choice."""+"""</p>"""),
+             ("Location on or off", """<p>Location is optional. If you turn it on, the map can start where you are, which is handy at lunchtime. If you leave it off, you can still move the map to any part of Markham and look there. Either way, a deal is not limited by where you are. A deal does not switch off because your phone is far away."""+"""</p>
+<p>This matters if you plan ahead. You can look at a place near your office on Sunday night, or near a friend's home before you meet, without being there. Pick the setting you prefer."""+"""</p>"""),
+             ("How to read a place on the map", """<p>Each place has a page. These are the parts worth a quick look.</p>
+<ul><li><strong>Live deals.</strong> The deal type, the days and hours, and any limits on uses.</li><li><strong>Menu.</strong> Photos and sections, so you can see what you would order.</li><li><strong>Stars and reviews.</strong> Reviews come only from scanned visits. Deals get likes, and restaurants get stars.</li><li><strong>Opening hours.</strong> A deal can be live while the kitchen is about to close, so check both.</li></ul>
+<p>The deal types are a 2 for 1, a percent off, a dollar off, or free with a dish. <a href="/blog/compare-restaurant-deals-worth-it">Is it a good deal?</a> explains how to compare them."""+"""</p>"""),
+             ("A worked example: three lunches", """<p>Say you want lunch on a weekday and you find three places on the map. These are round example numbers, not real restaurants.</p>
+<div class="callout math"><b>Three $14 lunches, three deals (example)</b><table><thead><tr><th>Place</th><th>Menu price</th><th>Deal</th><th>You pay</th></tr></thead><tbody>
+<tr><td>Place A</td><td>$14.00</td><td>$3 off</td><td>$14.00 &minus; $3.00 = $11.00</td></tr>
+<tr><td>Place B</td><td>$14.00</td><td>20% off</td><td>$14.00 &minus; $2.80 = $11.20</td></tr>
+<tr><td>Place C</td><td>$14.00 for the dish</td><td>Free drink with a dish (the drink would be $4.50)</td><td>$14.00 for the dish and the drink</td></tr>
+</tbody></table></div>
+<p>The free drink only counts if you wanted a drink. If you did, Place C gives you the dish and a $4.50 drink for $14.00, which works out to $14.00 &minus; $4.50 = $9.50 for the dish alone, the best value of the three. If you never buy a drink, Place A is the cheapest at $11.00. The cheapest deal depends on what you would order anyway."""+"""</p>"""),
+             ("Claim only what you will use", """<p>A diner can claim a deal once a day. If three places each have a deal, claim only the one you will use, and keep the others for another day. A restaurant can pause or end a deal, so if you want one, use it soon. <a href="/blog/daily-claim-week-of-fig-deals-markham-diners-math">Using your daily claim</a> shows a week of claims."""+"""</p>
+<p>Some deals let you come back. A restaurant can allow a deal to be used more than once, up to 20 times, with an optional wait between uses. Your screen shows a new code after each scan. <a href="/blog/deals-you-can-use-more-than-once-diners-fig-how-it-works">Deals you can use more than once</a> has details."""+"""</p>"""),
+             ("At the restaurant", """<ol><li>Open your claimed deal and show the QR code.</li><li>Staff scan it. A deal code works once.</li><li>Check the discount on your bill.</li><li>After the visit, you can leave a review, since reviews come from scanned visits.</li></ol>
+<p>If you order takeout, you pay online in the app at checkout. Your card is held and charged when the restaurant accepts, and nothing is charged if the restaurant declines. <a href="/blog/order-takeout-on-fig-step-by-step-card-held-pickup-code">Ordering takeout on FIG</a> goes through each step."""+"""</p>"""),
+             ("Plan ahead: a Saturday example", """<p>Say you are meeting a friend near Markham Village on Saturday and you want to decide on Friday night. Open the web app as a guest, move the map to that part of town, and look at the places with live deals. Open two or three, read the menus, and check the stars and reviews. Note the days and hours of each deal, since a deal may not run on Saturday. Then, on Saturday, make an account if you have not yet, claim the one you picked, and send your friend the place so you both know where to go."""+"""</p>
+<p>Deals come from the restaurants, and a restaurant can start, pause or end one at any time, so the map shows what is live now. It can look different from one day to the next. If the place you wanted has no deal on the day, you can still go, since the menu and reviews help whether or not there is a discount."""+"""</p>"""),
+             ("A few ideas for using the map", """<ul><li>Search near where you will be, not where you are.</li><li>Look at menus first and deals second, so you do not pick a place only because of a discount.</li><li>Check the hours of the deal and of the kitchen.</li><li>If you are going as a group, read <a href="/blog/group-dining-deals">Eating out as a group</a>.</li></ul>
+<p>FIG is Markham first, expanding to Richmond Hill and Vaughan Mills. If a place you like is not on the map yet, you can tell FIG on <a href="/contact">the contact page</a>."""+"""</p>"""),
+         ],
+         faq=[("Do I need an account to use the FIG map?", "No. Home works as a guest, so you can browse places, menus, reviews and live deals. You need an account to claim, order, save or review."),
+              ("Does turning location on change which deals I can use?", "No. Location is optional and never limits a deal."),
+              ("How often can I claim a deal?", "A diner can claim a deal once a day."),
+              ("How old do I have to be?", "Diners must be 14 or older."),
+              ("What do I show at the restaurant?", "Your QR code. Staff scan it. A deal code works once, and if the deal can be used more than once, your screen shows a new code after each scan."),
+              ("Is there a FIG app for iPhone or Android?", "They are coming. FIG is open on the web today at www.figpromo.ca/app."),
+              ("Can restaurants see my phone number?", "No. Restaurants never see diners' phone numbers.")]),
+
 ]
